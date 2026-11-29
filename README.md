@@ -1315,7 +1315,11 @@ Gilbert Strang - [Matrix Methods in Data Analysis, Signal Processing, and Machin
 #### Things I google a lot
 [Color Codes](https://github.com/d3/d3-3.x-api-reference/blob/master/Ordinal-Scales.md#categorical-colors)  
 [Frequency codes for time series](https://pandas.pydata.org/pandas-docs/stable/timeseries.html#offset-aliases)  
-[Date parsing codes](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior)  
+[Date parsing codes](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior)
+
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
 
 ## Contributing  
 Do you know a package that should be on this list? Did you spot a package that is no longer maintained and should be removed from this list? Then feel free to read the [contribution guidelines](CONTRIBUTING.md) and submit your pull request or create a new issue.  
