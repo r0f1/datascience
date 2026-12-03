@@ -1275,6 +1275,7 @@ Gilbert Strang - [Matrix Methods in Data Analysis, Signal Processing, and Machin
 [Awesome Dash](https://github.com/ucg8j/awesome-dash)   
 [Awesome Decision Trees](https://github.com/benedekrozemberczki/awesome-decision-tree-papers)    
 [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)   
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)\
 [Awesome ETL](https://github.com/pawl/awesome-etl)   
 [Awesome Financial Machine Learning](https://github.com/firmai/financial-machine-learning)   
 [Awesome Fraud Detection](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers)   
