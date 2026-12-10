@@ -263,6 +263,7 @@ Bland-Altman Plot [1](https://pingouin-stats.org/generated/pingouin.plot_blandal
 [patsy](https://github.com/pydata/patsy/) - R-like syntax for statistical models.  
 [mlxtend](https://rasbt.github.io/mlxtend/user_guide/feature_extraction/LinearDiscriminantAnalysis/) - LDA.  
 [featuretools](https://github.com/Featuretools/featuretools) - Automated feature engineering, [example](https://github.com/WillKoehrsen/automated-feature-engineering/blob/master/walk_through/Automated_Feature_Engineering.ipynb).  
+[scikit-link](https://github.com/rodrigo-arenas/scikit-link) - Aggregate features from related tables, fitted inside scikit-learn pipelines and CV folds.  
 [tsfresh](https://github.com/blue-yonder/tsfresh) - Time series feature engineering.  
 [temporian](https://github.com/google/temporian) - Time series feature engineering by Google.  
 [pyhctsa](https://github.com/DynamicsAndNeuralSystems/pyhctsa) - Time series feature engineering.  
