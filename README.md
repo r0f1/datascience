@@ -1024,6 +1024,7 @@ Distances for comparing histograms and detecting outliers - [Talk](https://www.y
 [telemanom](https://github.com/khundman/telemanom) - Detect anomalies in multivariate time series data using LSTMs.  
 [luminaire](https://github.com/zillow/luminaire) - Anomaly Detection for time series.  
 [rrcf](https://github.com/kLabUM/rrcf) - Robust Random Cut Forest algorithm for anomaly detection on streams.  
+[pybenford](https://github.com/anirbanmukherjee2709/pybenford) - Benford's Law digit tests (Nigrini) for screening financial and audit data for manipulated numbers.  
 
 #### Concept Drift & Domain Shift
 [TorchDrift](https://github.com/TorchDrift/TorchDrift) - Drift Detection for PyTorch Models.  
