@@ -71,6 +71,7 @@
 [docling](https://github.com/docling-project/docling) - Text extraction.  
 [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - OCR.  
 [chandra](https://github.com/datalab-to/chandra) - OCR.  
+[ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - PDFs and scans to Markdown or JSON, with a page citation per value.  
 
 #### Big Data
 [spark](https://docs.databricks.com/spark/latest/dataframes-datasets/introduction-to-dataframes-python.html#work-with-dataframes) - `DataFrame` for big data, [cheatsheet](https://gist.github.com/crawles/b47e23da8218af0b9bd9d47f5242d189), [tutorial](https://github.com/ericxiao251/spark-syntax).  
