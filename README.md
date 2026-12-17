@@ -1104,6 +1104,7 @@ Plotting learning curve: [link](http://www.ritchieng.com/machinelearning-learnin
 #### Model Uncertainty
 [awesome-conformal-prediction](https://github.com/valeman/awesome-conformal-prediction) - Uncertainty quantification.  
 [uncertainty-toolbox](https://github.com/uncertainty-toolbox/uncertainty-toolbox) - Predictive uncertainty quantification, calibration, metrics, and visualization.  
+[calibration-metrics](https://github.com/academicquant/calibration-metrics) - Expected calibration error, reliability table, Brier score and log loss in NumPy, with tests.  
 
 #### Model Explanation, Interpretability, Feature Importance
 [Princeton - Reproducibility Crisis in ML‑based Science](https://sites.google.com/princeton.edu/rep-workshop)   
