@@ -88,6 +88,7 @@
 #### Command line tools, CSV
 [csvkit](https://github.com/wireservice/csvkit) - Command line tool for CSV files.  
 [csvsort](https://pypi.org/project/csvsort/) - Sort large csv files.  
+[quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python 3.10+ CLI for exact-decimal .NET vs SQL Server rounding tie-outs on CSV/TSV/JSON batches, multiset duplicate-row reconciliation, and SHA-256/Ed25519 manifest verification.  
 
 #### Classical Statistics
 
