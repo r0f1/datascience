@@ -1263,6 +1263,7 @@ Gilbert Strang - [Matrix Methods in Data Analysis, Signal Processing, and Machin
 [Awesome Adversarial Machine Learning](https://github.com/yenchenlin/awesome-adversarial-machine-learning)    
 [Awesome AI Booksmarks](https://github.com/goodrahstar/my-awesome-AI-bookmarks)    
 [Awesome AI on Kubernetes](https://github.com/CognonicLabs/awesome-AI-kubernetes)    
+[Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers)  
 [Awesome Big Data](https://github.com/onurakpolat/awesome-bigdata)    
 [Awesome Biological Image Analysis](https://github.com/hallvaaw/awesome-biological-image-analysis)  
 [Awesome Business Machine Learning](https://github.com/firmai/business-machine-learning)    
