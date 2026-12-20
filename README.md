@@ -105,6 +105,7 @@
 [timeseriesdatasets_R](https://lightbluetitan.github.io/timeseriesdatasets_R/) - Time series datasets (R package).  
 [usdatasets](https://lightbluetitan.github.io/usdatasets/) - US-exclusive datasets (crime, economics, education, finance, energy, healthcare) (R package).  
 [economic datasets](https://captgouda24.github.io/nicholas-decker.github.io/datasets.html) - Economic datasets.  
+[Caffeine Half-Life & Sleep Cutoff Open Data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) - Verified EFSA caffeine half-life decay matrix, bedtime cutoff schedule, and 31-drink MAFF/MEXT/USDA/CSPI dataset (CSV, JSON, zero-dependency Python 3 CLI & integrity validator, CC-BY-4.0).  
 
 ##### p-values
 [The ASA Statement on p-Values: Context, Process, and Purpose](https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1154108#.Vt2XIOaE2MN)  
