@@ -963,6 +963,7 @@ Turn time series into images and use Neural Nets: [example](https://gist.github.
 [Chaos Genius](https://github.com/chaos-genius/chaos_genius) - ML powered analytics engine for outlier/anomaly detection and root cause analysis.  
 [timesfm](https://github.com/google-research/timesfm) - Pretrained Time Series Foundation Model from Google.  
 [chronos](https://github.com/amazon-science/chronos-forecasting) - Pretrained language models for probabilistic time series forecasting by Amazon.  
+[Coactivity](https://github.com/chernistry/coactivity) - Builds NetworkX graphs from pairwise time series tests and retains adjusted p-values on each edge.  
 
 #### Time Series - Nixla
 [nixtla](https://github.com/Nixtla/nixtla) - Pretrained Time Series Foundation Model for forecasting and anomaly detection.  
