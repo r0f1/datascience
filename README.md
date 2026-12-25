@@ -466,6 +466,7 @@ Embeddings - [GloVe](https://nlp.stanford.edu/projects/glove/) ([[1](https://www
 [stanza](https://github.com/stanfordnlp/stanza) - NLP Library.  
 [Chatistics](https://github.com/MasterScrat/Chatistics) - Turn Messenger, Hangouts, WhatsApp and Telegram chat logs into DataFrames.  
 [textdistance](https://github.com/life4/textdistance) - Collection for comparing distances between two or more sequences.  
+[eye-verify-citations](https://github.com/lewis-hue/eye-verify-citations) - Zero-dependency Python CLI and library for verifying academic DOIs, detecting retracted papers, and auditing BibTeX/Markdown/LaTeX references against Crossref and OpenAlex.  
 
 #### Bio Image Analysis
 [Lee et al. - A beginner's guide to rigor and reproducibility in fluorescence imaging experiments](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080651/)  
