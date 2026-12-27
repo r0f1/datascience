@@ -993,6 +993,7 @@ Tutorial on using cvxpy: [1](https://calmcode.io/cvxpy-one/the-stigler-diet.html
 [OpenBBTerminal](https://github.com/OpenBB-finance/OpenBBTerminal) - Terminal.  
 [mplfinance](https://github.com/matplotlib/mplfinance) - Financial markets data visualization.  
 [eulerpool](https://github.com/eulerpool/eulerpool-python) - Read stock, ETF, fundamentals and macro data from the Eulerpool API.  
+[FinHot](https://finhot.wangdada8208.xyz/en) - Free, anonymous, read-only bilingual (EN/ZH) financial news and event-timeline intelligence via REST API v1 (OpenAPI 3.1), RSS, `llms.txt`, and remote MCP ([docs](https://github.com/wangdada8208/finhot-mcp)).  
 
 ##### Quantopian Stack
 [pyfolio](https://github.com/quantopian/pyfolio) - Portfolio and risk analytics.  
