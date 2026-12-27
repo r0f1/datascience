@@ -224,6 +224,7 @@ Bland-Altman Plot [1](https://pingouin-stats.org/generated/pingouin.plot_blandal
 [tipr](https://github.com/LucyMcGowan/tipr) - Sensitivity analyses for unmeasured confounders (R package).  
 [quartets](https://github.com/r-causal/quartets) - Anscombe’s Quartet, Causal Quartet, [Datasaurus Dozen](https://github.com/jumpingrivers/datasauRus) and others (R package).    
 [episensr](https://cran.r-project.org/web/packages/episensr/vignettes/episensr.html) - Quantitative Bias Analysis for Epidemiologic Data (=simulation of possible effects of different sources of bias) (R package).  
+[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open MIT/CC-BY-4.0 bilingual methodology & MCP specification repository for 60 browser-private clinical calculators (WHO Asia-Pacific BMI, CKD-EPI 2021, AHA PREVENT 2024, FIB-4, Sampson-NIH 2020 LDL-C), 52 specialty quizzes, and 134,700+ Vietnam medical facilities (Zero-PHI, educational reference).  
 
 #### Machine Learning Tutorials
 [Statistical Inference and Regression](https://mattblackwell.github.io/gov2002-book/)  
