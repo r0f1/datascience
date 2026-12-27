@@ -1101,6 +1101,7 @@ Distances for comparing histograms and detecting outliers - [Talk](https://www.y
 Plotting learning curve: [link](http://www.ritchieng.com/machinelearning-learning-curve/).  
 [yellowbrick](http://www.scikit-yb.org/en/latest/api/model_selection/learning_curve.html) - Learning curve.  
 [pyroc](https://github.com/noudald/pyroc) - Receiver Operating Characteristic (ROC) curves.  
+[osel](https://github.com/orridian/osel) - Compare two evaluation runs on the same examples: paired confidence intervals, exact McNemar test, minimum detectable gap.  
 
 #### Model Uncertainty
 [awesome-conformal-prediction](https://github.com/valeman/awesome-conformal-prediction) - Uncertainty quantification.  
