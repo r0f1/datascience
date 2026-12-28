@@ -260,6 +260,7 @@ Bland-Altman Plot [1](https://pingouin-stats.org/generated/pingouin.plot_blandal
 [pdpipe](https://github.com/shaypal5/pdpipe) - Pipelines for DataFrames.  
 [scikit-lego](https://github.com/koaning/scikit-lego) - Custom transformers for pipelines.  
 [categorical-encoding](https://github.com/scikit-learn-contrib/categorical-encoding) - Categorical encoding of variables, [vtreat (R package)](https://cran.r-project.org/web/packages/vtreat/vignettes/vtreat.html).  
+[target-encoding](https://github.com/KirillTushin/target_encoding) - Compute out-of-fold target means for categories and feature pairs in scikit-learn pipelines.  
 [patsy](https://github.com/pydata/patsy/) - R-like syntax for statistical models.  
 [mlxtend](https://rasbt.github.io/mlxtend/user_guide/feature_extraction/LinearDiscriminantAnalysis/) - LDA.  
 [featuretools](https://github.com/Featuretools/featuretools) - Automated feature engineering, [example](https://github.com/WillKoehrsen/automated-feature-engineering/blob/master/walk_through/Automated_Feature_Engineering.ipynb).  
