@@ -965,6 +965,7 @@ Turn time series into images and use Neural Nets: [example](https://gist.github.
 [Chaos Genius](https://github.com/chaos-genius/chaos_genius) - ML powered analytics engine for outlier/anomaly detection and root cause analysis.  
 [timesfm](https://github.com/google-research/timesfm) - Pretrained Time Series Foundation Model from Google.  
 [chronos](https://github.com/amazon-science/chronos-forecasting) - Pretrained language models for probabilistic time series forecasting by Amazon.  
+[ts-detection](https://github.com/KereMath/ts-detection) - Pretrained detector of anomalies, change points, base type and stationarity in univariate time series.  
 
 #### Time Series - Nixla
 [nixtla](https://github.com/Nixtla/nixtla) - Pretrained Time Series Foundation Model for forecasting and anomaly detection.  
@@ -1027,6 +1028,7 @@ Distances for comparing histograms and detecting outliers - [Talk](https://www.y
 [luminaire](https://github.com/zillow/luminaire) - Anomaly Detection for time series.  
 [rrcf](https://github.com/kLabUM/rrcf) - Robust Random Cut Forest algorithm for anomaly detection on streams.  
 [pybenford](https://github.com/anirbanmukherjee2709/pybenford) - Benford's Law digit tests (Nigrini) for screening financial and audit data for manipulated numbers.  
+[ts-detection](https://github.com/KereMath/ts-detection) - Pretrained detector of point and collective anomalies and of mean, variance and trend shifts in univariate time series.  
 
 #### Concept Drift & Domain Shift
 [TorchDrift](https://github.com/TorchDrift/TorchDrift) - Drift Detection for PyTorch Models.  
