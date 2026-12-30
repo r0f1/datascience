@@ -1142,6 +1142,7 @@ scikit-learn - [Permutation Importance](https://scikit-learn.org/stable/modules/
 [mljar](https://github.com/mljar/mljar-supervised) - Automated machine learning.  
 [automl_zero](https://github.com/google-research/google-research/tree/master/automl_zero) - Automatically discover computer programs that can solve machine learning tasks from Google.  
 [AlphaPy](https://github.com/ScottfreeLLC/AlphaPy) - Automated Machine Learning using scikit-learn xgboost, LightGBM and others.  
+[autogluon](https://github.com/autogluon/autogluon) - Automated machine learning on tabular and time series data, fast and accurate in a few lines of code.  
 
 #### Graph Representation Learning
 [Karate Club](https://github.com/benedekrozemberczki/karateclub) - Unsupervised learning on graphs.   
