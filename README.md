@@ -19,6 +19,7 @@
 [just](https://github.com/casey/just) - Command runner. Replacement for make.  
 [python-dotenv](https://github.com/theskumar/python-dotenv) - Manage environment variables.  
 [structlog](https://github.com/hynek/structlog) - Python logging.  
+[logbrew-sdk](https://github.com/LogBrewCo/sdk/tree/main/python/logbrew_py) - Error tracking, structured logging, distributed tracing, and metrics for Python.  
 [more_itertools](https://more-itertools.readthedocs.io/en/latest/) - Extension of itertools.  
 [tqdm](https://github.com/tqdm/tqdm) - Progress bars for for-loops. Also supports [pandas apply()](https://stackoverflow.com/a/34365537/1820480).  
 [hydra](https://github.com/facebookresearch/hydra) - Configuration management.  
