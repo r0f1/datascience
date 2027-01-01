@@ -71,6 +71,7 @@
 [docling](https://github.com/docling-project/docling) - Text extraction.  
 [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - OCR.  
 [chandra](https://github.com/datalab-to/chandra) - OCR.  
+[PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Cross-platform ONNX Runtime and OpenVINO Python/Rust inference port of PaddleOCR's 25-class document layout and reading-order detection model (Apache-2.0).  
 
 #### Big Data
 [spark](https://docs.databricks.com/spark/latest/dataframes-datasets/introduction-to-dataframes-python.html#work-with-dataframes) - `DataFrame` for big data, [cheatsheet](https://gist.github.com/crawles/b47e23da8218af0b9bd9d47f5242d189), [tutorial](https://github.com/ericxiao251/spark-syntax).  
