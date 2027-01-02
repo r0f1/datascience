@@ -105,6 +105,7 @@
 [timeseriesdatasets_R](https://lightbluetitan.github.io/timeseriesdatasets_R/) - Time series datasets (R package).  
 [usdatasets](https://lightbluetitan.github.io/usdatasets/) - US-exclusive datasets (crime, economics, education, finance, energy, healthcare) (R package).  
 [economic datasets](https://captgouda24.github.io/nicholas-decker.github.io/datasets.html) - Economic datasets.  
+[Sumlator Open Web Infrastructure Datasets](https://github.com/sumlator/sumlator-open-datasets) - CC BY 4.0 Parquet and CSV web infrastructure datasets (AI crawlers & llms.txt, DNS/SPF/DMARC, B2B SaaS TXT verification, hosting ASN and web CVE telemetry) from Sumlator (sumlator.com), with 4 reproducible DuckDB + matplotlib Google Colab notebooks querying live Hugging Face Parquet over HTTPS.  
 
 ##### p-values
 [The ASA Statement on p-Values: Context, Process, and Purpose](https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1154108#.Vt2XIOaE2MN)  
